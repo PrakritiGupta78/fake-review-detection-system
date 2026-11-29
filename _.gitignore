@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+reviews.db
+review_model.pkl
+venv/
+.venv/
